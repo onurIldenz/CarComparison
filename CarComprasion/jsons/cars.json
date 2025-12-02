@@ -1,0 +1,42 @@
+//
+//  Untitled.swift
+//  CarComparison
+//
+//  Created by Onur İldeniz on 2.12.2025.
+//
+
+[
+  {
+    "id": "1E2F3A4B-5C6D-7E8F-9A0B-1C2D3E4F5A6B",
+    "brand": "BMW",
+    "model": "320i",
+    "year": 2022,
+    "horsepower": 170,
+    "engine": "2.0",
+    "fuel": "Benzin",
+    "price": 1450000,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": "2F3A4B5C-6D7E-8F9A-0B1C-2D3E4F5A6B7C",
+    "brand": "Mercedes",
+    "model": "C200",
+    "year": 2021,
+    "horsepower": 184,
+    "engine": "1.5",
+    "fuel": "Benzin",
+    "price": 1500000,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": "3A4B5C6D-7E8F-9A0B-1C2D-3E4F5A6B7C8D",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "horsepower": 140,
+    "engine": "1.8",
+    "fuel": "Benzin",
+    "price": 400000,
+    "image": "https://via.placeholder.com/150"
+  }
+]

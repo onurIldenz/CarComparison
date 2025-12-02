@@ -1,0 +1,24 @@
+[
+    {
+        "id": "1",
+        "brand": "BMW",
+        "model": "320i",
+        "year": 2022,
+        "horsepower": 170,
+        "engine": "2.0",
+        "fuel": "Benzin",
+        "price": 1450000,
+        "image": "https://i.imgur.com/Qr4E0GQ.jpeg"
+    },
+    {
+        "id": "2",
+        "brand": "Mercedes",
+        "model": "C200",
+        "year": 2021,
+        "horsepower": 184,
+        "engine": "1.5",
+        "fuel": "Benzin",
+        "price": 1500000,
+        "image": "https://i.imgur.com/lYpGvF8.jpeg"
+    }
+]
